@@ -1,1 +1,1 @@
-wa
+go page 1 {https://github.com/manussavee/lab11-2/wiki/Page1}
