@@ -1,1 +1,2 @@
-go [tool]<https://github.com/manussavee/lab11-2/wiki/Page2>
+- folder2
+  - [page2](page2)
